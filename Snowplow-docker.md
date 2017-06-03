@@ -1,0 +1,1 @@
+Snowplow docker integrate snowplow collector, enrich and elasticsearch sink
