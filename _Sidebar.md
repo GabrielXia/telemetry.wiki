@@ -3,7 +3,7 @@
 - [[How to use]]
 - [[How to develop]]
 
-### Understanding of the stacks
+### The stacks
 - [[snowplow docker]]
 - [[Logstash]]
 - [[Elasticsearch]]
