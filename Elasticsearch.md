@@ -1,0 +1,1 @@
+Elasticsearch stocks both metrics and logs. It provides us the search engine to search the information we collect.
