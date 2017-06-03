@@ -1,0 +1,1 @@
+Logstash docker listens the log events from server side, parser it to Json form and send it to the Elasticsearch. 
