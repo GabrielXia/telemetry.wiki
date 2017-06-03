@@ -1,0 +1,1 @@
+Kibana is used to visualize data we collect. 
