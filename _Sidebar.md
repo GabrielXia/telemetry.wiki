@@ -3,4 +3,9 @@
 - [[How to use]]
 - [[How to develop]]
 
-### Details of the stacks
+### Understanding of the stacks
+- [[snowplow docker]]
+- [[Logstash]]
+- [[Elasticsearch]]
+- [[Kibana]]
+- [[iglu]]
