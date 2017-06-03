@@ -1,0 +1,1 @@
+Iglu docker is based on postgres docker. It stores the json schma for MovingBlocks metric event.
