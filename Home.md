@@ -7,6 +7,6 @@ Telemetry is the telemetry server system for [MovingBlocks](https://github.com/M
 
 The telemetry has two main uses:
   - Gather the in game metric to let developpers know how we can provide more fun
-  - Gather the error log to know more bugs existed 
+  - Gather the error log to know more bugs existed
 
-[[/img/server.png]]
+[[/img/server.jpg]]
